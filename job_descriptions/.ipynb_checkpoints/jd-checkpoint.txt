@@ -1,0 +1,10 @@
+Python Developer
+
+Skills Required:
+Python
+SQL
+Machine Learning
+Pandas
+NumPy
+Git
+Communication
